@@ -1,0 +1,51 @@
+@import 'tailwindcss';
+*, html{
+    font-family: "Inter", sans-serif;
+
+}
+.ongdan{
+
+  animation: slideRightToLeft 2s ease-in-out forwards;
+}
+
+@keyframes slideRightToLeft {
+  from {
+    transform: translateX(100%); 
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+.chapdan {
+ 
+  animation: slideLeftToRight 2s ease-in-out forwards;
+}
+
+@keyframes slideLeftToRight {
+  from {
+    transform: translateX(-100%); 
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0); 
+    opacity: 1;
+  }
+}
+:root {
+  --bg-color: #ffffff;
+  --text-color: #000000;
+  --card-bg: #f0f0f0;
+}
+
+[data-theme="dark"] {
+  --bg-color: #0f172a;
+  --text-color: #e5e7eb;
+  --card-bg: #1f2937;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}
