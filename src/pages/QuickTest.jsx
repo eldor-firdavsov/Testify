@@ -5,10 +5,10 @@ import { questions } from "../data/data.js";
 export default function QuickTest() {
   const [started, setStarted] = useState(false);
   const [finished, setFinished] = useState(false);
-  const [testQuestions, setTestQuestions] = useState>([]);
+  const [testQuestions, setTestQuestions] = useState([]);
   const [current, setCurrent] = useState(0);
   const [maxReached, setMaxReached] = useState(0);
-  const [selected, setSelected] = useState<string | null>(null);
+  const [selected, setSelected] = useState(null);
   const [answers, setAnswers] = useState({});
   const [mode, setMode] = useState("answering");
   const [score, setScore] = useState(0);

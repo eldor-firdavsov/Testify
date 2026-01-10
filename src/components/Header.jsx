@@ -7,11 +7,11 @@ import {
   HiOutlineMoon,
 } from "react-icons/hi";
 import Logo from "../assets/TestifyLogo.png";
-import { useTheme } from "../Context/ThemeContext.jsx";
+// import { useTheme } from "../Context/ThemeContext.jsx";
 
 export default function Header() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
-  const { theme, toggleTheme } = useTheme();
+  // const { theme, toggleTheme } = useTheme();
   const location = useLocation();
   const navigate = useNavigate(); // ← useNavigate qo‘shildi
 
@@ -28,9 +28,9 @@ export default function Header() {
 
   return (
     <header className="bg-white/70 backdrop-blur-xl sticky top-0 z-50 border-b border-gray-50">
-      <div className="max-w-[1200px] mx-auto px-6 py-5">
+      <div className="max-w-[85%] mx-auto px-6 py-5">
         <nav className="flex items-center justify-between">
-          <Link to="/" className="opacity-90 hover:opacity-100 transition-opacity">
+          <Link to="/dashboard" className="opacity-90 hover:opacity-100 transition-opacity">
             <img src={Logo} alt="logo" className="h-7" />
           </Link>
 
@@ -56,10 +56,10 @@ export default function Header() {
 
             {/* THEME SWITCH */}
             <button
-              onClick={toggleTheme}
+              // onClick={toggleTheme}
               className="text-gray-400 hover:text-gray-600 transition-colors text-xl"
             >
-              {theme === "dark" ? <HiOutlineSun /> : <HiOutlineMoon />}
+              {/* {theme === "dark" ? <HiOutlineSun /> : <HiOutlineMoon />} */}
             </button>
 
             {/* LOGOUT BUTTON */}

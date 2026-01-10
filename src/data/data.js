@@ -217,3 +217,153 @@ export const reading2 = {
     { questionId: 8, answer: "A" },
   ],
 };
+
+
+
+
+export const readingData = {
+  passage: {
+    title: "The Future of Work",
+    text: `Many experts believe that the future of work will change dramatically.
+Advances in technology, especially artificial intelligence, are already transforming
+the way people work. Some jobs are disappearing, while new ones are being created.
+
+Remote working has also become more common. Employees can now work from home,
+saving time and money on transport. Companies benefit because they can hire
+workers from different countries.
+
+However, there are concerns. Some people worry about job security, while others
+feel isolated working alone. Experts suggest that workers should learn new skills
+to remain competitive in the job market.`
+  },
+
+  multipleChoice: [
+    {
+      id: 1,
+      question: "What is mainly discussed in the passage?",
+      options: [
+        "Transport problems",
+        "Technology in schools",
+        "Changes in work life",
+        "Office design"
+      ],
+      answer: "Changes in work life"
+    },
+    {
+      id: 2,
+      question: "What is changing jobs?",
+      options: [
+        "Education system",
+        "Artificial intelligence",
+        "Government rules",
+        "Social media"
+      ],
+      answer: "Artificial intelligence"
+    },
+    {
+      id: 3,
+      question: "Why do companies like remote work?",
+      options: [
+        "Offices are smaller",
+        "Workers are faster",
+        "They can hire globally",
+        "Salaries are lower"
+      ],
+      answer: "They can hire globally"
+    },
+    {
+      id: 4,
+      question: "What should workers do?",
+      options: [
+        "Change jobs",
+        "Work alone",
+        "Learn new skills",
+        "Move abroad"
+      ],
+      answer: "Learn new skills"
+    }
+  ],
+
+  trueFalse: [
+    {
+      id: 5,
+      statement: "All jobs will disappear in the future.",
+      answer: "FALSE"
+    },
+    {
+      id: 6,
+      statement: "Remote work saves money on transport.",
+      answer: "TRUE"
+    },
+    {
+      id: 7,
+      statement: "Workers feel more social at home.",
+      answer: "NOT GIVEN"
+    },
+    {
+      id: 8,
+      statement: "Experts advise learning new skills.",
+      answer: "TRUE"
+    }
+  ],
+
+  gapFill: [
+    {
+      id: 9,
+      question: "Technology is changing the way people _______.",
+      answer: "work"
+    },
+    {
+      id: 10,
+      question: "Some workers feel _______ when working alone.",
+      answer: "isolated"
+    },
+    {
+      id: 11,
+      question: "Employees should stay _______ in the job market.",
+      answer: "competitive"
+    }
+  ]
+};
+
+export const vocabularyData = {
+  synonyms: [
+    {
+      id: 12,
+      word: "Dramatically",
+      options: ["Slowly", "Suddenly", "Significantly", "Quietly"],
+      answer: "Significantly"
+    },
+    {
+      id: 13,
+      word: "Concern",
+      options: ["Happiness", "Worry", "Anger", "Excitement"],
+      answer: "Worry"
+    },
+    {
+      id: 14,
+      word: "Competitive",
+      options: [
+        "Lazy",
+        "Strong",
+        "Successful",
+        "Trying to be better than others"
+      ],
+      answer: "Trying to be better than others"
+    },
+    {
+      id: 15,
+      word: "Benefit",
+      options: ["Advantage", "Problem", "Delay", "Risk"],
+      answer: "Advantage"
+    }
+  ],
+
+  matching: [
+    { id: 16, word: "Transform", correct: "Change completely" },
+    { id: 17, word: "Remote", correct: "Work from home" },
+    { id: 18, word: "Hire", correct: "Employ" },
+    { id: 19, word: "Skill", correct: "Learn" },
+    { id: 20, word: "Isolated", correct: "Alone" }
+  ]
+};

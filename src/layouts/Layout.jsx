@@ -1,5 +1,5 @@
 import { Outlet } from 'react-router-dom';
-import DashboardHeader from '../components/Header.js';
+import DashboardHeader from '../components/Header.jsx';
 
 export default function Layout() {
   return (

@@ -1,30 +1,30 @@
-import { createContext, useContext, useEffect, useState } from "react";
+// import { createContext, useContext, useEffect, useState } from "react";
 
-const ThemeContext = createContext(null);
+// const ThemeContext = createContext(null);
 
-export const ThemeProvider = ({ children }) => {
-  const [theme, setTheme] = useState(
-    localStorage.getItem("theme") || "light"
-  );
+// export const ThemeProvider = ({ children }) => {
+//   const [theme, setTheme] = useState(
+//     localStorage.getItem("theme") || "light"
+//   );
 
-  useEffect(() => {
-    document.documentElement.setAttribute("data-theme", theme);
-    localStorage.setItem("theme", theme);
-  }, [theme]);
+//   useEffect(() => {
+//     document.documentElement.setAttribute("data-theme", theme);
+//     localStorage.setItem("theme", theme);
+//   }, [theme]);
 
-  const toggleTheme = () => {
-    setTheme(prev => (prev === "light" ? "dark" : "light"));
-  };
+//   const toggleTheme = () => {
+//     setTheme(prev => (prev === "light" ? "dark" : "light"));
+//   };
 
-  return (
-    <ThemeContext.Provider value={{ theme, toggleTheme }}>
-      {children}
-    </ThemeContext.Provider>
-  );
-};
+//   return (
+//     <ThemeContext.Provider value={{ theme, toggleTheme }}>
+//       {children}
+//     </ThemeContext.Provider>
+//   );
+// };
 
-export const useTheme = () => {
-  const context = useContext(ThemeContext);
-  if (!context) throw new Error("useTheme must be used inside ThemeProvider");
-  return context;
-};
+// export const useTheme = () => {
+//   const context = useContext(ThemeContext);
+//   if (!context) throw new Error("useTheme must be used inside ThemeProvider");
+//   return context;
+// };

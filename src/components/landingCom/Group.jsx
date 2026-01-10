@@ -10,7 +10,7 @@ export default function Group() {
         <div className='md:px-29 w-100% px-5'>
 
             {/* BANNER */}
-            <div className="w-full  h-auto lg:h-[300px] pxs-6 md:pl-6 lg:pl-[56px]   pt-6 lg:py-[38px] flex flex-col lg:flex-row items-center justify-between mt-10 lg:mt-25 rounded-[20px] bg-gradient-to-l from-[#1864EE] to-[#073256]">
+            <div className="w-full max-w-[1400px] h-auto lg:h-[300px] pxs-6 md:pl-6 lg:pl-[56px]   pt-6 lg:py-[38px] flex flex-col lg:flex-row items-center justify-between mt-10 lg:mt-25 rounded-[20px] bg-gradient-to-l from-[#1864EE] to-[#073256]">
                 <div className="flex flex-col gap-4 lg:gap-6 text-center lg:text-left">
                     <p className="text-blue-300 text-sm lg:text-base">Vision up jamoasi</p>
                     <h1 className="text-xl sm:text-2xl lg:text-[30px] font-bold text-white">
@@ -63,8 +63,8 @@ export default function Group() {
 
                                 <div className='flex gap-5 p-5 items-center text-xl text-[#073256]'>
                                     <a className='hover:text-[#1864EE]' href={items.link}><FaInstagram /></a>
-                                    <a className='hover:text-[#1864EE]' href={items.link}><FaTelegram /></a>
-                                    <a className='hover:text-[#1864EE]' href={items.link}><FaGithub /></a>
+                                    <a className='hover:text-[#1864EE]' href={items.tlink}><FaTelegram /></a>
+                                    <a className='hover:text-[#1864EE]' href={items.git}><FaGithub /></a>
                                 </div>
 
                                 <p>{items.experience}+ tajriba</p>
