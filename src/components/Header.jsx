@@ -23,7 +23,7 @@ export default function Header() {
   const handleLogout = () => {
     // Agar siz token yoki user data localStorage yoki contextda saqlagan bo‘lsangiz:
     localStorage.removeItem("userToken"); // misol
-    navigate("/login"); // sign in sahifasiga yo‘naltiradi
+    navigate("/"); // sign in sahifasiga yo‘naltiradi
   };
 
   return (
