@@ -21,7 +21,7 @@ export default function QuickTest() {
 
   /* ---------- LOGIC ---------- */
   const generateMultilevelTest = () => {
-    const levelCounts = { A1: 5, A2: 5, B1: 5, B2: 5, C1: 3, C2: 2 };
+    const levelCounts = { A1: 3, A2: 3, B1: 3, B2: 3, C1: 2, C2: 1 };
     const result = [];
     const poolData = [...questions];
     Object.keys(levelCounts).forEach(level => {
