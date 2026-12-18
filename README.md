@@ -1,16 +1,45 @@
-# React + Vite
+<div align="center">
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# 📝 Testify
 
-Currently, two official plugins are available:
+**An online CEFR English testing platform, with an AI examiner that grades your writing.**
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+<img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
+<img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
+<img src="https://img.shields.io/badge/Groq-Llama_3.3_70B-F55036?style=flat-square" alt="Groq Llama 3.3 70B" />
+<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
 
-## React Compiler
+</div>
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Features
 
-## Expanding the ESLint configuration
+- **Quick test**: a timed quiz with 30 seconds per question
+- **Mock CEFR test**: a reading section plus an AI-checked writing task
+- **AI writing examiner**: your essay is scored out of 75 on task achievement, lexical resource, grammatical range and coherence, and mapped to a CEFR level (Below B1 → C1). Powered by Llama 3.3 70B on Groq.
+- **Certificate-style results page** with Reading and Writing scores
+- **Personal dashboard** after sign-up (Supabase Auth)
+- Light and dark themes, and a landing page in Uzbek
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🧱 Tech stack
+
+React · Vite · React Router · Tailwind CSS · Supabase Auth · Groq SDK (`llama-3.3-70b-versatile`) · Lucide and React Icons
+
+## 🚀 Run it locally
+
+```bash
+git clone https://github.com/eldor-firdavsov/Testify.git
+cd Testify
+npm install
+npm run dev
+```
+
+Create a `.env` file:
+
+```env
+VITE_SUPABASE_URL=...
+VITE_SUPABASE_ANON_KEY=...
+VITE_GROQ_API=...
+```
+
+> ⚠️ The Groq call currently runs in the browser (`dangerouslyAllowBrowser`). That's fine for local development, but before a public deploy, move it into a server function so the API key isn't shipped to visitors.
